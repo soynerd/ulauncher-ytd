@@ -1,0 +1,18 @@
+{
+  "required_api_version": "2.0.0",
+  "name": "YouTube Downloader",
+  "description": "Download video or playlist using yt-dlp",
+  "developer_name": "Soynerd",
+  "icon": "images/icon.png",
+  "options": {
+    "query_debounce": 0.1
+  },
+  "preferences": [
+    {
+      "id": "keyword",
+      "type": "keyword",
+      "name": "Keyword",
+      "default_value": "ytd"
+    }
+  ]
+}

@@ -1,15 +1,15 @@
 # YouTube Downloader (Ulauncher Extension)
 
-A simple **Ulauncher extension** to download videos or playlists using `yt-dlp`.
+A simple **Ulauncher extension** that lets you download YouTube videos and playlists from the Ulauncher search box using `yt-dlp`.
 
 ---
 
-## 🚀 Features
+## 🚀 What It Does
 
 * Download a single YouTube video instantly
 * Download full playlists into organized folders
 * Uses powerful `yt-dlp` backend
-* Simple keyword-based usage inside Ulauncher
+* Works directly from Ulauncher with the keyword `ytd`
 
 ---
 
@@ -43,6 +43,14 @@ ulauncher --restart
 ## ⌨️ Usage
 
 Default keyword: `ytd`
+
+To activate the extension, open Ulauncher and type:
+
+```text
+ytd
+```
+
+Ulauncher will show usage help. Then continue with one of the commands below.
 
 ### ▶️ Download a single video
 
@@ -121,6 +129,7 @@ yt-dlp --js-runtimes node -f "bv*+ba/b"
 * Ensure `/usr/local/bin/yt-dlp` exists, or update the path in `main.py`
 * Playlist downloads may take time depending on size
 * Some sites may require additional dependencies
+* The extension accepts both `-all` and `all` for playlist downloads
 
 ---
 

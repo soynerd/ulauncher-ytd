@@ -12,7 +12,26 @@
       "id": "keyword",
       "type": "keyword",
       "name": "Keyword",
+      "description": "Type this keyword in Ulauncher, then paste a video or playlist URL followed by -all.",
       "default_value": "ytd"
+    },
+    {
+      "id": "download_path",
+      "type": "text",
+      "name": "Download Path",
+      "default_value": "~/Downloads"
+    },
+    {
+      "id": "filename_template",
+      "type": "text",
+      "name": "Filename Template",
+      "default_value": "%(title)s.%(ext)s"
+    },
+    {
+      "id": "format",
+      "type": "text",
+      "name": "Format",
+      "default_value": "bestvideo+bestaudio/best"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "required_api_version": "2.0.0",
   "name": "YouTube Downloader",
-  "description": "Download a single video with `ytd <url>` or a full playlist with `ytd <playlist_url> -all` using yt-dlp.",
+  "description": "Download video or playlist using yt-dlp",
   "developer_name": "Soynerd",
   "icon": "images/icon.png",
   "options": {
@@ -11,38 +11,8 @@
     {
       "id": "keyword",
       "type": "keyword",
-      "name": "Activation",
-      "description": "Type this keyword in Ulauncher, then paste a video URL.",
-      "default_value": "ytd <URL>"
-    },
-    {
-      "id": "keyword",
-      "type": "keyword",
-      "name": "Activation",
-      "description": "Type this keyword in Ulauncher, then paste a playlist URL to download all videos in the playlist.",
-      "default_value": "ytd <URL> -all"
-    },
-    
-    {
-      "id": "download_path",
-      "type": "text",
-      "name": "Download Path",
-      "description": "The directory where downloaded videos will be saved.",
-      "default_value": "~/Downloads"
-    },
-    {
-      "id": "filename_template",
-      "type": "text",
-      "name": "Filename Template",
-      "description": "The template for naming downloaded files. See yt-dlp documentation for available variables.",
-      "default_value": "%(title)s.%(ext)s"
-    },
-    {
-      "id": "format",
-      "type": "text",
-      "name": "Format",
-      "description": "The format to download. See yt-dlp documentation for format options.",
-      "default_value": "bestvideo+bestaudio/best"
+      "name": "Keyword",
+      "default_value": "ytd"
     }
   ]
 }
